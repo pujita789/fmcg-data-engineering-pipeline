@@ -1,6 +1,6 @@
-# 🚀 End-to-End Data Engineering Pipeline using Databricks
+# End-to-End Data Engineering Pipeline using Databricks
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates an end-to-end Data Engineering pipeline built using **Databricks**, **PySpark**, **Delta Lake**, and the **Medallion Architecture (Bronze → Silver → Gold)**.
 
@@ -8,7 +8,7 @@ The pipeline ingests raw FMCG data, transforms it into analytics-ready datasets,
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
                 Raw CSV Files
@@ -30,7 +30,7 @@ The pipeline ingests raw FMCG data, transforms it into analytics-ready datasets,
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Databricks
 - PySpark
@@ -42,7 +42,7 @@ The pipeline ingests raw FMCG data, transforms it into analytics-ready datasets,
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 project/
@@ -73,7 +73,7 @@ project/
 
 ---
 
-## 🧱 Data Pipeline
+##  Data Pipeline
 
 ### Bronze Layer
 - Reads raw CSV files
@@ -108,7 +108,7 @@ project/
 
 ---
 
-## 🔄 Incremental Processing
+##  Incremental Processing
 
 The project supports incremental loading using Delta Lake.
 
@@ -146,7 +146,7 @@ incremental_load_fact
 
 ---
 
-## 📈 Key Features
+## Key Features
 
 - End-to-End ETL Pipeline
 - Medallion Architecture
@@ -159,7 +159,7 @@ incremental_load_fact
 
 ---
 
-## 🎯 Skills Demonstrated
+##  Skills Demonstrated
 
 - PySpark
 - SQL
@@ -173,7 +173,7 @@ incremental_load_fact
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Integration with AWS S3
 - Data Quality Validation
@@ -184,7 +184,7 @@ incremental_load_fact
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Pujita Chakraborty**
 

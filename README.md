@@ -1,10 +1,27 @@
-# End-to-End Data Engineering Pipeline using Databricks
+# Sportswear Acquisition Data Integration Pipeline
 
 ## Project Overview
 
-This project demonstrates an end-to-end Data Engineering pipeline built using **Databricks**, **PySpark**, **Delta Lake**, and the **Medallion Architecture (Bronze → Silver → Gold)**.
+A large sports apparel company acquired a smaller sportswear brand that maintained years of sales, customer, and product data in inconsistent and unstructured formats. The lack of a standardized data platform made it difficult to integrate the acquired company's data into enterprise analytics and reporting.
 
-The pipeline ingests raw FMCG data, transforms it into analytics-ready datasets, and orchestrates the complete workflow using **Databricks Workflows**.
+This project demonstrates how a modern Data Engineering pipeline can solve that challenge using **Databricks**, **PySpark**, **Delta Lake**, and the **Medallion Architecture (Bronze → Silver → Gold)**.
+
+The pipeline ingests raw data from the acquired company's systems, stores it in the Bronze layer, cleanses and standardizes it in the Silver layer, and creates business-ready Gold datasets for reporting and analytics. The entire workflow is orchestrated using **Databricks Workflows**, providing an automated, scalable, and reliable data processing solution.
+
+## Business Problem
+
+- Sports apparel company acquires a smaller sportswear company.
+- Historical data exists in multiple raw and inconsistent formats.
+- Data quality issues prevent direct reporting and analysis.
+- Business teams require a unified and trusted analytics layer.
+
+## Solution
+
+- Built an end-to-end Medallion Architecture pipeline.
+- Ingested raw datasets into the Bronze layer.
+- Cleaned, standardized, validated, and transformed data in the Silver layer.
+- Generated analytics-ready Gold tables for business reporting.
+- Orchestrated the complete pipeline using Databricks Workflows.
 
 ---
 
